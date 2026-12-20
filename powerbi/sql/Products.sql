@@ -1,0 +1,1 @@
+select platform||':'||encode(convert_to(product,'UTF8'),'hex') product_key, platform||' / '||product||' ['||encode(convert_to(product,'UTF8'),'hex')||']' product_label from (select distinct platform,product from public.rn_sample) p

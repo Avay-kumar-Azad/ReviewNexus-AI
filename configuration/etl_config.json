@@ -1,0 +1,134 @@
+{
+  "supported_platforms": [
+    "Amazon",
+    "Flipkart"
+  ],
+  "expected_columns": [
+    "review_id",
+    "platform",
+    "product_id",
+    "product_asin",
+    "product_name",
+    "brand",
+    "category",
+    "source_category",
+    "customer_id",
+    "review_title",
+    "review_text",
+    "rating",
+    "review_date",
+    "review_timestamp",
+    "helpful_votes",
+    "verified_purchase",
+    "product_price",
+    "store",
+    "product_average_rating",
+    "product_rating_count",
+    "product_categories",
+    "metadata_matched"
+  ],
+  "required_fields": [
+    "review_id",
+    "platform",
+    "product_id",
+    "product_name",
+    "category",
+    "review_text",
+    "rating"
+  ],
+  "supported_categories": [
+    "Smartphones",
+    "Laptops",
+    "Headphones",
+    "Smartwatches",
+    "Smart TVs",
+    "Speakers",
+    "Electronic Accessories",
+    "Other Electronics",
+    "Unclassified"
+  ],
+  "flipkart_unavailable_fields": [
+    "product_asin",
+    "source_category",
+    "customer_id",
+    "review_date",
+    "review_timestamp",
+    "helpful_votes",
+    "verified_purchase",
+    "store",
+    "product_average_rating",
+    "product_rating_count",
+    "product_categories",
+    "metadata_matched"
+  ],
+  "validation": {
+    "minimum_rating": 1,
+    "maximum_rating": 5,
+    "require_integer_rating": true,
+    "minimum_price": 0,
+    "minimum_helpful_votes": 0,
+    "allow_future_review_dates": false,
+    "require_unique_review_ids": true
+  },
+  "transformation": {
+    "preserve_original_source_files": true,
+    "normalize_whitespace": true,
+    "preserve_review_meaning": true,
+    "fabricate_missing_values": false,
+    "automatically_remove_potential_duplicates": false,
+    "quarantine_invalid_records": true,
+    "normalize_categories": true,
+    "normalize_brands": true,
+    "cross_platform_product_matching": false,
+    "price_currency_verified": false
+  },
+  "sentiment": {
+    "positive_ratings": [
+      4,
+      5
+    ],
+    "neutral_ratings": [
+      3
+    ],
+    "negative_ratings": [
+      1,
+      2
+    ],
+    "preserve_source_sentiment": true,
+    "keep_ml_predictions_separate": true
+  },
+  "processing": {
+    "random_seed": 42,
+    "encoding": "utf-8-sig",
+    "verify_source_checksums": true,
+    "generate_processing_reports": true
+  },
+  "data_governance": {
+    "license_clearance_complete": false,
+    "allow_raw_data_redistribution": false,
+    "allow_raw_review_text_external_ai": false,
+    "allow_commercial_deployment": false
+  },
+  "paths": {
+    "amazon_source": "data/local/amazon_reviews.csv",
+    "flipkart_source": "data/local/flipkart_reviews.csv",
+    "combined_source": "data/local/reviewnexus_combined_reviews.csv",
+    "processed_amazon": "data/local/amazon",
+    "processed_flipkart": "data/local/flipkart",
+    "processed_combined": "data/local/combined",
+    "rejected_records": "data/local/rejected",
+    "reports": "data/local/etl",
+    "dataset_manifest": "data/local/dataset_manifest.json",
+    "integration_report": "data/local/combined_integration_report.json",
+    "quality_summary": "data/local/combined_quality_summary.json",
+    "issue_register": "data/local/etl_issue_register.csv",
+    "flipkart_source_sentiment": "data/local/flipkart_source_sentiment.csv"
+  },
+  "database": {
+    "engine": "postgresql",
+    "database_name": "publication_unconfigured",
+    "batch_size": 1000
+  },
+  "project": "ReviewNexus AI source edition",
+  "configuration_version": "1.0.0"
+}

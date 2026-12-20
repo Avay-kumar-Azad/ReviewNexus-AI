@@ -1,0 +1,470 @@
+{
+  "page": "Amazon vs Flipkart",
+  "width": 1280,
+  "height": 720,
+  "visuals": [
+    {
+      "position": {
+        "x": 16,
+        "y": 12,
+        "width": 1248,
+        "height": 44,
+        "z": 0,
+        "tabOrder": 0
+      },
+      "title": "Pages",
+      "type": "pageNavigator",
+      "bindings": {},
+      "sorting": null,
+      "filters": [
+        "Categories.category",
+        "Reviews.rating",
+        "Reviews.proxy"
+      ],
+      "interaction": "page navigation",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 66,
+        "width": 408,
+        "height": 64,
+        "z": 1,
+        "tabOrder": 1
+      },
+      "title": "Category",
+      "type": "slicer",
+      "bindings": {
+        "Values": [
+          "Categories.category"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Categories.category",
+        "Reviews.rating",
+        "Reviews.proxy"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 436,
+        "y": 66,
+        "width": 408,
+        "height": 64,
+        "z": 2,
+        "tabOrder": 2
+      },
+      "title": "Rating",
+      "type": "slicer",
+      "bindings": {
+        "Values": [
+          "Reviews.rating"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Categories.category",
+        "Reviews.rating",
+        "Reviews.proxy"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 856,
+        "y": 66,
+        "width": 408,
+        "height": 64,
+        "z": 3,
+        "tabOrder": 3
+      },
+      "title": "Proxy",
+      "type": "slicer",
+      "bindings": {
+        "Values": [
+          "Reviews.proxy"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Categories.category",
+        "Reviews.rating",
+        "Reviews.proxy"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 140,
+        "width": 198,
+        "height": 92,
+        "z": 4,
+        "tabOrder": 4
+      },
+      "title": "Amazon Reviews",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Amazon Reviews"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Categories.category",
+        "Reviews.rating",
+        "Reviews.proxy"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 226,
+        "y": 140,
+        "width": 198,
+        "height": 92,
+        "z": 5,
+        "tabOrder": 5
+      },
+      "title": "Flipkart Reviews",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Flipkart Reviews"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Categories.category",
+        "Reviews.rating",
+        "Reviews.proxy"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 436,
+        "y": 140,
+        "width": 198,
+        "height": 92,
+        "z": 6,
+        "tabOrder": 6
+      },
+      "title": "Amazon Average Rating",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Amazon Average Rating"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Categories.category",
+        "Reviews.rating",
+        "Reviews.proxy"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 646,
+        "y": 140,
+        "width": 198,
+        "height": 92,
+        "z": 7,
+        "tabOrder": 7
+      },
+      "title": "Flipkart Average Rating",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Flipkart Average Rating"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Categories.category",
+        "Reviews.rating",
+        "Reviews.proxy"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 856,
+        "y": 140,
+        "width": 198,
+        "height": 92,
+        "z": 8,
+        "tabOrder": 8
+      },
+      "title": "Amazon Satisfaction Percentage",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Amazon Satisfaction Percentage"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Categories.category",
+        "Reviews.rating",
+        "Reviews.proxy"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 1066,
+        "y": 140,
+        "width": 198,
+        "height": 92,
+        "z": 9,
+        "tabOrder": 9
+      },
+      "title": "Flipkart Satisfaction Percentage",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Flipkart Satisfaction Percentage"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Categories.category",
+        "Reviews.rating",
+        "Reviews.proxy"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 242,
+        "width": 408,
+        "height": 184,
+        "z": 10,
+        "tabOrder": 10
+      },
+      "title": "Sample volume",
+      "type": "clusteredBarChart",
+      "bindings": {
+        "Category": [
+          "Platforms.platform"
+        ],
+        "Y": [
+          "Total Reviews"
+        ]
+      },
+      "sorting": [
+        "Total Reviews",
+        "Descending"
+      ],
+      "filters": [
+        "Categories.category",
+        "Reviews.rating",
+        "Reviews.proxy"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 436,
+        "y": 242,
+        "width": 408,
+        "height": 184,
+        "z": 11,
+        "tabOrder": 11
+      },
+      "title": "Unequal product coverage",
+      "type": "clusteredBarChart",
+      "bindings": {
+        "Category": [
+          "Platforms.platform"
+        ],
+        "Y": [
+          "Total Products"
+        ]
+      },
+      "sorting": [
+        "Total Products",
+        "Descending"
+      ],
+      "filters": [
+        "Categories.category",
+        "Reviews.rating",
+        "Reviews.proxy"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 856,
+        "y": 242,
+        "width": 408,
+        "height": 184,
+        "z": 12,
+        "tabOrder": 12
+      },
+      "title": "Rating mix",
+      "type": "clusteredColumnChart",
+      "bindings": {
+        "Category": [
+          "Reviews.rating"
+        ],
+        "Y": [
+          "Total Reviews"
+        ],
+        "Series": [
+          "Platforms.platform"
+        ]
+      },
+      "sorting": [
+        "Reviews.rating",
+        "Ascending"
+      ],
+      "filters": [
+        "Categories.category",
+        "Reviews.rating",
+        "Reviews.proxy"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 438,
+        "width": 408,
+        "height": 184,
+        "z": 13,
+        "tabOrder": 13
+      },
+      "title": "Proxy mix",
+      "type": "clusteredBarChart",
+      "bindings": {
+        "Category": [
+          "Reviews.proxy"
+        ],
+        "Y": [
+          "Total Reviews"
+        ],
+        "Series": [
+          "Platforms.platform"
+        ]
+      },
+      "sorting": [
+        "Total Reviews",
+        "Descending"
+      ],
+      "filters": [
+        "Categories.category",
+        "Reviews.rating",
+        "Reviews.proxy"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 436,
+        "y": 438,
+        "width": 408,
+        "height": 184,
+        "z": 14,
+        "tabOrder": 14
+      },
+      "title": "Heuristic issue rate",
+      "type": "clusteredBarChart",
+      "bindings": {
+        "Category": [
+          "Platforms.platform"
+        ],
+        "Y": [
+          "Detected Complaint Rate"
+        ]
+      },
+      "sorting": [
+        "Detected Complaint Rate",
+        "Descending"
+      ],
+      "filters": [
+        "Categories.category",
+        "Reviews.rating",
+        "Reviews.proxy"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 856,
+        "y": 438,
+        "width": 408,
+        "height": 184,
+        "z": 15,
+        "tabOrder": 15
+      },
+      "title": "Category satisfaction",
+      "type": "pivotTable",
+      "bindings": {
+        "Rows": [
+          "Categories.category"
+        ],
+        "Columns": [
+          "Platforms.platform"
+        ],
+        "Values": [
+          "Customer Satisfaction Percentage"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Categories.category",
+        "Reviews.rating",
+        "Reviews.proxy"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 634,
+        "width": 1248,
+        "height": 72,
+        "z": 16,
+        "tabOrder": 16
+      },
+      "title": "ReviewNexus AI  /  Amazon vs Flipkart  ·  Sample  /  stored AI only, independent of slicers",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Insight Status"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Categories.category",
+        "Reviews.rating",
+        "Reviews.proxy"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    }
+  ]
+}

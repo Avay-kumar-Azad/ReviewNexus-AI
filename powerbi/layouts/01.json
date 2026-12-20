@@ -1,0 +1,464 @@
+{
+  "page": "Executive Overview",
+  "width": 1280,
+  "height": 720,
+  "visuals": [
+    {
+      "position": {
+        "x": 16,
+        "y": 12,
+        "width": 1248,
+        "height": 44,
+        "z": 0,
+        "tabOrder": 0
+      },
+      "title": "Pages",
+      "type": "pageNavigator",
+      "bindings": {},
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Categories.category",
+        "Calendar.yr"
+      ],
+      "interaction": "page navigation",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 66,
+        "width": 408,
+        "height": 64,
+        "z": 1,
+        "tabOrder": 1
+      },
+      "title": "Platform",
+      "type": "slicer",
+      "bindings": {
+        "Values": [
+          "Platforms.platform"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Categories.category",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 436,
+        "y": 66,
+        "width": 408,
+        "height": 64,
+        "z": 2,
+        "tabOrder": 2
+      },
+      "title": "Category",
+      "type": "slicer",
+      "bindings": {
+        "Values": [
+          "Categories.category"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Categories.category",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 856,
+        "y": 66,
+        "width": 408,
+        "height": 64,
+        "z": 3,
+        "tabOrder": 3
+      },
+      "title": "Yr",
+      "type": "slicer",
+      "bindings": {
+        "Values": [
+          "Calendar.yr"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Categories.category",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 140,
+        "width": 198,
+        "height": 92,
+        "z": 4,
+        "tabOrder": 4
+      },
+      "title": "Total Reviews",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Total Reviews"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Categories.category",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 226,
+        "y": 140,
+        "width": 198,
+        "height": 92,
+        "z": 5,
+        "tabOrder": 5
+      },
+      "title": "Total Products",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Total Products"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Categories.category",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 436,
+        "y": 140,
+        "width": 198,
+        "height": 92,
+        "z": 6,
+        "tabOrder": 6
+      },
+      "title": "Known Brands",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Known Brands"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Categories.category",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 646,
+        "y": 140,
+        "width": 198,
+        "height": 92,
+        "z": 7,
+        "tabOrder": 7
+      },
+      "title": "Average Rating",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Average Rating"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Categories.category",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 856,
+        "y": 140,
+        "width": 198,
+        "height": 92,
+        "z": 8,
+        "tabOrder": 8
+      },
+      "title": "Customer Satisfaction Percentage",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Customer Satisfaction Percentage"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Categories.category",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 1066,
+        "y": 140,
+        "width": 198,
+        "height": 92,
+        "z": 9,
+        "tabOrder": 9
+      },
+      "title": "Detected Complaint Rate",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Detected Complaint Rate"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Categories.category",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 242,
+        "width": 408,
+        "height": 184,
+        "z": 10,
+        "tabOrder": 10
+      },
+      "title": "Collected sample",
+      "type": "donutChart",
+      "bindings": {
+        "Category": [
+          "Platforms.platform"
+        ],
+        "Y": [
+          "Total Reviews"
+        ]
+      },
+      "sorting": [
+        "Total Reviews",
+        "Descending"
+      ],
+      "filters": [
+        "Platforms.platform",
+        "Categories.category",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 436,
+        "y": 242,
+        "width": 408,
+        "height": 184,
+        "z": 11,
+        "tabOrder": 11
+      },
+      "title": "Star ratings",
+      "type": "clusteredColumnChart",
+      "bindings": {
+        "Category": [
+          "Reviews.rating"
+        ],
+        "Y": [
+          "Total Reviews"
+        ]
+      },
+      "sorting": [
+        "Reviews.rating",
+        "Ascending"
+      ],
+      "filters": [
+        "Platforms.platform",
+        "Categories.category",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 856,
+        "y": 242,
+        "width": 408,
+        "height": 184,
+        "z": 12,
+        "tabOrder": 12
+      },
+      "title": "Rating proxies",
+      "type": "clusteredBarChart",
+      "bindings": {
+        "Category": [
+          "Reviews.proxy"
+        ],
+        "Y": [
+          "Total Reviews"
+        ]
+      },
+      "sorting": [
+        "Total Reviews",
+        "Descending"
+      ],
+      "filters": [
+        "Platforms.platform",
+        "Categories.category",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 438,
+        "width": 408,
+        "height": 184,
+        "z": 13,
+        "tabOrder": 13
+      },
+      "title": "Category satisfaction",
+      "type": "clusteredBarChart",
+      "bindings": {
+        "Category": [
+          "Categories.category"
+        ],
+        "Y": [
+          "Customer Satisfaction Percentage"
+        ]
+      },
+      "sorting": [
+        "Customer Satisfaction Percentage",
+        "Descending"
+      ],
+      "filters": [
+        "Platforms.platform",
+        "Categories.category",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 436,
+        "y": 438,
+        "width": 408,
+        "height": 184,
+        "z": 14,
+        "tabOrder": 14
+      },
+      "title": "Marketplace satisfaction",
+      "type": "clusteredBarChart",
+      "bindings": {
+        "Category": [
+          "Platforms.platform"
+        ],
+        "Y": [
+          "Customer Satisfaction Percentage"
+        ]
+      },
+      "sorting": [
+        "Customer Satisfaction Percentage",
+        "Descending"
+      ],
+      "filters": [
+        "Platforms.platform",
+        "Categories.category",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 856,
+        "y": 438,
+        "width": 408,
+        "height": 184,
+        "z": 15,
+        "tabOrder": 15
+      },
+      "title": "Dated reviews only",
+      "type": "lineChart",
+      "bindings": {
+        "Category": [
+          "Calendar.period"
+        ],
+        "Y": [
+          "Monthly Review Count"
+        ]
+      },
+      "sorting": [
+        "Calendar.period",
+        "Ascending"
+      ],
+      "filters": [
+        "Platforms.platform",
+        "Categories.category",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 634,
+        "width": 1248,
+        "height": 72,
+        "z": 16,
+        "tabOrder": 16
+      },
+      "title": "ReviewNexus AI  /  Executive Overview  ·  Sample  /  stored AI only, independent of slicers",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Insight Status"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Categories.category",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    }
+  ]
+}

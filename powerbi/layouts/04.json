@@ -1,0 +1,408 @@
+{
+  "page": "Product Performance",
+  "width": 1280,
+  "height": 720,
+  "visuals": [
+    {
+      "position": {
+        "x": 16,
+        "y": 12,
+        "width": 1248,
+        "height": 44,
+        "z": 0,
+        "tabOrder": 0
+      },
+      "title": "Pages",
+      "type": "pageNavigator",
+      "bindings": {},
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Products.product_label",
+        "Threshold.minimum"
+      ],
+      "interaction": "page navigation",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 66,
+        "width": 408,
+        "height": 64,
+        "z": 1,
+        "tabOrder": 1
+      },
+      "title": "Platform",
+      "type": "slicer",
+      "bindings": {
+        "Values": [
+          "Platforms.platform"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Products.product_label",
+        "Threshold.minimum"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 436,
+        "y": 66,
+        "width": 408,
+        "height": 64,
+        "z": 2,
+        "tabOrder": 2
+      },
+      "title": "Product Label",
+      "type": "slicer",
+      "bindings": {
+        "Values": [
+          "Products.product_label"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Products.product_label",
+        "Threshold.minimum"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 856,
+        "y": 66,
+        "width": 408,
+        "height": 64,
+        "z": 3,
+        "tabOrder": 3
+      },
+      "title": "Minimum",
+      "type": "slicer",
+      "bindings": {
+        "Values": [
+          "Threshold.minimum"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Products.product_label",
+        "Threshold.minimum"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 140,
+        "width": 303,
+        "height": 92,
+        "z": 4,
+        "tabOrder": 4
+      },
+      "title": "Total Products",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Total Products"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Products.product_label",
+        "Threshold.minimum"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 331,
+        "y": 140,
+        "width": 303,
+        "height": 92,
+        "z": 5,
+        "tabOrder": 5
+      },
+      "title": "Known Brands",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Known Brands"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Products.product_label",
+        "Threshold.minimum"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 646,
+        "y": 140,
+        "width": 303,
+        "height": 92,
+        "z": 6,
+        "tabOrder": 6
+      },
+      "title": "Total Categories",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Total Categories"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Products.product_label",
+        "Threshold.minimum"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 961,
+        "y": 140,
+        "width": 303,
+        "height": 92,
+        "z": 7,
+        "tabOrder": 7
+      },
+      "title": "Minimum Reviews",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Minimum Reviews"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Products.product_label",
+        "Threshold.minimum"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 242,
+        "width": 408,
+        "height": 184,
+        "z": 8,
+        "tabOrder": 8
+      },
+      "title": "Highest rated",
+      "type": "clusteredBarChart",
+      "bindings": {
+        "Category": [
+          "Products.product_label"
+        ],
+        "Y": [
+          "Eligible Rating"
+        ]
+      },
+      "sorting": [
+        "Eligible Rating",
+        "Descending"
+      ],
+      "filters": [
+        "Platforms.platform",
+        "Products.product_label",
+        "Threshold.minimum"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 436,
+        "y": 242,
+        "width": 408,
+        "height": 184,
+        "z": 9,
+        "tabOrder": 9
+      },
+      "title": "Lowest rated",
+      "type": "clusteredBarChart",
+      "bindings": {
+        "Category": [
+          "Products.product_label"
+        ],
+        "Y": [
+          "Eligible Rating"
+        ]
+      },
+      "sorting": [
+        "Eligible Rating",
+        "Ascending"
+      ],
+      "filters": [
+        "Platforms.platform",
+        "Products.product_label",
+        "Threshold.minimum"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 856,
+        "y": 242,
+        "width": 408,
+        "height": 184,
+        "z": 10,
+        "tabOrder": 10
+      },
+      "title": "Satisfaction rank",
+      "type": "tableEx",
+      "bindings": {
+        "Values": [
+          "Products.product_label",
+          "Product Satisfaction Rank",
+          "Eligible Satisfaction"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Products.product_label",
+        "Threshold.minimum"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 438,
+        "width": 408,
+        "height": 184,
+        "z": 11,
+        "tabOrder": 11
+      },
+      "title": "Categories and brands",
+      "type": "pivotTable",
+      "bindings": {
+        "Rows": [
+          "Categories.category"
+        ],
+        "Columns": [
+          "Brands.brand_label"
+        ],
+        "Values": [
+          "Eligible Satisfaction"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Products.product_label",
+        "Threshold.minimum"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 436,
+        "y": 438,
+        "width": 408,
+        "height": 184,
+        "z": 12,
+        "tabOrder": 12
+      },
+      "title": "Volume vs satisfaction",
+      "type": "scatterChart",
+      "bindings": {
+        "Category": [
+          "Products.product_label"
+        ],
+        "X": [
+          "Product Review Count"
+        ],
+        "Y": [
+          "Eligible Satisfaction"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Products.product_label",
+        "Threshold.minimum"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 856,
+        "y": 438,
+        "width": 408,
+        "height": 184,
+        "z": 13,
+        "tabOrder": 13
+      },
+      "title": "Product performance",
+      "type": "tableEx",
+      "bindings": {
+        "Values": [
+          "Products.product_label",
+          "Product Review Count",
+          "Eligible Rating",
+          "Eligible Satisfaction",
+          "Eligible Complaint Rate"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Products.product_label",
+        "Threshold.minimum"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 634,
+        "width": 1248,
+        "height": 72,
+        "z": 14,
+        "tabOrder": 14
+      },
+      "title": "ReviewNexus AI  /  Product Performance  ·  Sample  /  stored AI only, independent of slicers",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Insight Status"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Products.product_label",
+        "Threshold.minimum"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+
+# =====================================
+# ReviewNexus AI - Git Ignore
+# =====================================
+
+# Python Virtual Environment
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment Variables and Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Jupyter Notebook Cache
+.ipynb_checkpoints/
+
+# Testing Cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Raw and Processed Datasets
+data/raw/
+data/processed/
+
+# Trained Machine Learning Models
+models/*.pkl
+models/*.joblib
+
+# Application Logs
+logs/
+*.log
+
+# Generated Reports
+reports/*.pdf
+reports/*.xlsx
+reports/*.csv
+
+# Power BI Temporary Files
+*.pbix.tmp
+*.pbit.tmp
+
+# VS Code Local Settings
+.vscode/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Files
+*.tmp
+*.bak
+# Environment and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Testing and temporary files
+.pytest_cache/
+.ipynb_checkpoints/
+*.bak
+*.log
+
+# Large datasets
+data/raw/
+data/processed/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary development backups
+backups/
+
+# Application runtime logs
+logs/
+
+# Generated combined dataset reports
+reports/combined/
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Generated data analysis reports
+reports/amazon/
+reports/flipkart/
+reports/combined/
+reports/etl/
+# Local database diagnostics and private backups
+reports/database/
+*.dump
+*.backup
+*.sql.gz
+
+# Private local research artifacts
+reports/phase1/
+models/*.json
+models/*.npz
+models/*.tmp
+reports/phase2/
+
+# Private Desktop workspace and academic exports
+reports/phase3/
+**/.pbi/
+*.pbix
+*.pbit
+*.abf
+*.pbip
+powerbi/project/
+reports/phase4/
+
+# Local products of independent runs
+reports/
+models/
+data/
+*.csv.txt
+*.json.txt
+*.joblib
+*.parquet
+*.pbix
+*.pkl
+*.xlsx
+*.pdf
+*.docx
+*.pptx

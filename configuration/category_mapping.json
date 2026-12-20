@@ -1,0 +1,135 @@
+
+{
+    "version": "2.0.0",
+    "mapping_status": "Rule-based mapping requiring quality review",
+    "categories": {
+        "Smartphones": [
+            "smartphone",
+            "smartphones",
+            "mobile phone",
+            "mobile phones",
+            "cell phone",
+            "cell phones",
+            "unlocked cell phones",
+            "iphone",
+            "android phone"
+        ],
+        "Laptops": [
+            "laptop",
+            "laptops",
+            "notebook computer",
+            "notebook computers",
+            "chromebook",
+            "macbook",
+            "gaming laptop"
+        ],
+        "Headphones": [
+            "headphone",
+            "headphones",
+            "earphone",
+            "earphones",
+            "earbud",
+            "earbuds",
+            "headset",
+            "headsets",
+            "neckband",
+            "airpods"
+        ],
+        "Smartwatches": [
+            "smartwatch",
+            "smartwatches",
+            "smart watch",
+            "smart watches",
+            "fitness tracker",
+            "fitness band",
+            "apple watch"
+        ],
+        "Smart TVs": [
+            "smart tv",
+            "smart television",
+            "android tv",
+            "google tv",
+            "smart led tv",
+            "smart oled tv",
+            "smart televisions"
+        ],
+        "Speakers": [
+            "speaker",
+            "speakers",
+            "bluetooth speaker",
+            "wireless speaker",
+            "soundbar",
+            "sound bar",
+            "home theater"
+        ],
+        "Electronic Accessories": [
+            "charger",
+            "charging cable",
+            "power bank",
+            "usb hub",
+            "adapter",
+            "adapters",
+            "mouse",
+            "keyboard",
+            "screen protector",
+            "tempered glass",
+            "phone case",
+            "protective case",
+            "phone cover",
+            "watch strap",
+            "watch band",
+            "memory card",
+            "usb cable",
+            "hdmi cable",
+            "laptop sleeve",
+            "laptop stand",
+            "phone holder",
+            "remote control",
+            "replacement battery",
+            "docking station",
+            "earbud case",
+            "headphone stand"
+        ],
+        "Other Electronics": [
+            "digital camera",
+            "webcam",
+            "printer",
+            "scanner",
+            "projector",
+            "computer monitor",
+            "desktop computer",
+            "tablet computer",
+            "graphics card",
+            "motherboard",
+            "router",
+            "calculator",
+            "microphone",
+            "electronics"
+        ],
+        "Unclassified": []
+    },
+    "accessory_context_keywords": [
+        "case for",
+        "cover for",
+        "charger for",
+        "compatible with",
+        "screen protector",
+        "protective case",
+        "replacement battery",
+        "watch strap",
+        "watch band",
+        "laptop sleeve",
+        "laptop stand",
+        "phone holder",
+        "headphone stand",
+        "remote control"
+    ],
+    "rules": {
+        "preserve_original_category": true,
+        "use_product_category_hierarchy": true,
+        "use_product_name_as_secondary_evidence": true,
+        "prioritize_accessory_context": true,
+        "review_ambiguous_matches": true,
+        "unmatched_category": "Unclassified"
+    }
+}

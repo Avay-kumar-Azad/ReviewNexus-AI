@@ -1,0 +1,1 @@
+select complaint_name issue from public.complaint_categories

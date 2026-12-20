@@ -1,0 +1,356 @@
+{
+  "page": "AI Business Insights",
+  "width": 1280,
+  "height": 720,
+  "visuals": [
+    {
+      "position": {
+        "x": 16,
+        "y": 12,
+        "width": 1248,
+        "height": 44,
+        "z": 0,
+        "tabOrder": 0
+      },
+      "title": "Pages",
+      "type": "pageNavigator",
+      "bindings": {},
+      "sorting": null,
+      "filters": [
+        "Briefs.topic",
+        "Briefs.scope",
+        "Briefs.generator"
+      ],
+      "interaction": "page navigation",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 66,
+        "width": 408,
+        "height": 64,
+        "z": 1,
+        "tabOrder": 1
+      },
+      "title": "Topic",
+      "type": "slicer",
+      "bindings": {
+        "Values": [
+          "Briefs.topic"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Briefs.topic",
+        "Briefs.scope",
+        "Briefs.generator"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 436,
+        "y": 66,
+        "width": 408,
+        "height": 64,
+        "z": 2,
+        "tabOrder": 2
+      },
+      "title": "Scope",
+      "type": "slicer",
+      "bindings": {
+        "Values": [
+          "Briefs.scope"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Briefs.topic",
+        "Briefs.scope",
+        "Briefs.generator"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 856,
+        "y": 66,
+        "width": 408,
+        "height": 64,
+        "z": 3,
+        "tabOrder": 3
+      },
+      "title": "Generator",
+      "type": "slicer",
+      "bindings": {
+        "Values": [
+          "Briefs.generator"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Briefs.topic",
+        "Briefs.scope",
+        "Briefs.generator"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 140,
+        "width": 408,
+        "height": 92,
+        "z": 4,
+        "tabOrder": 4
+      },
+      "title": "Latest Approved AI Insight Date",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Latest Approved AI Insight Date"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Briefs.topic",
+        "Briefs.scope",
+        "Briefs.generator"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 436,
+        "y": 140,
+        "width": 408,
+        "height": 92,
+        "z": 5,
+        "tabOrder": 5
+      },
+      "title": "Held-Out Macro F1",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Held-Out Macro F1"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Briefs.topic",
+        "Briefs.scope",
+        "Briefs.generator"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 856,
+        "y": 140,
+        "width": 408,
+        "height": 92,
+        "z": 6,
+        "tabOrder": 6
+      },
+      "title": "Rating Proxy and Prediction Agreement",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Rating Proxy and Prediction Agreement"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Briefs.topic",
+        "Briefs.scope",
+        "Briefs.generator"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 242,
+        "width": 408,
+        "height": 184,
+        "z": 7,
+        "tabOrder": 7
+      },
+      "title": "Executive summary",
+      "type": "tableEx",
+      "bindings": {
+        "Values": [
+          "Briefs.summary"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Briefs.topic",
+        "Briefs.scope",
+        "Briefs.generator"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 436,
+        "y": 242,
+        "width": 408,
+        "height": 184,
+        "z": 8,
+        "tabOrder": 8
+      },
+      "title": "Findings and platform comparison",
+      "type": "tableEx",
+      "bindings": {
+        "Values": [
+          "Briefs.findings"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Briefs.topic",
+        "Briefs.scope",
+        "Briefs.generator"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 856,
+        "y": 242,
+        "width": 408,
+        "height": 184,
+        "z": 9,
+        "tabOrder": 9
+      },
+      "title": "Risks and opportunities",
+      "type": "tableEx",
+      "bindings": {
+        "Values": [
+          "Briefs.risks",
+          "Briefs.opportunities"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Briefs.topic",
+        "Briefs.scope",
+        "Briefs.generator"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 438,
+        "width": 408,
+        "height": 184,
+        "z": 10,
+        "tabOrder": 10
+      },
+      "title": "Product and complaint actions",
+      "type": "tableEx",
+      "bindings": {
+        "Values": [
+          "Briefs.recommendations"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Briefs.topic",
+        "Briefs.scope",
+        "Briefs.generator"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 436,
+        "y": 438,
+        "width": 408,
+        "height": 184,
+        "z": 11,
+        "tabOrder": 11
+      },
+      "title": "Sentiment and model context",
+      "type": "tableEx",
+      "bindings": {
+        "Values": [
+          "Briefs.topic",
+          "Briefs.scope"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Briefs.topic",
+        "Briefs.scope",
+        "Briefs.generator"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 856,
+        "y": 438,
+        "width": 408,
+        "height": 184,
+        "z": 12,
+        "tabOrder": 12
+      },
+      "title": "Source and evidence",
+      "type": "tableEx",
+      "bindings": {
+        "Values": [
+          "Briefs.generator",
+          "Briefs.evidence"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Briefs.topic",
+        "Briefs.scope",
+        "Briefs.generator"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 634,
+        "width": 1248,
+        "height": 72,
+        "z": 13,
+        "tabOrder": 13
+      },
+      "title": "ReviewNexus AI  /  AI Business Insights  ·  Sample  /  stored AI only, independent of slicers",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Insight Status"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Briefs.topic",
+        "Briefs.scope",
+        "Briefs.generator"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    }
+  ]
+}

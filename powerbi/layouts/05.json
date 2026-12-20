@@ -1,0 +1,417 @@
+{
+  "page": "Complaint Analytics",
+  "width": 1280,
+  "height": 720,
+  "visuals": [
+    {
+      "position": {
+        "x": 16,
+        "y": 12,
+        "width": 1248,
+        "height": 44,
+        "z": 0,
+        "tabOrder": 0
+      },
+      "title": "Pages",
+      "type": "pageNavigator",
+      "bindings": {},
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Issues.issue",
+        "Calendar.yr"
+      ],
+      "interaction": "page navigation",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 66,
+        "width": 408,
+        "height": 64,
+        "z": 1,
+        "tabOrder": 1
+      },
+      "title": "Platform",
+      "type": "slicer",
+      "bindings": {
+        "Values": [
+          "Platforms.platform"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Issues.issue",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 436,
+        "y": 66,
+        "width": 408,
+        "height": 64,
+        "z": 2,
+        "tabOrder": 2
+      },
+      "title": "Issue",
+      "type": "slicer",
+      "bindings": {
+        "Values": [
+          "Issues.issue"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Issues.issue",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 856,
+        "y": 66,
+        "width": 408,
+        "height": 64,
+        "z": 3,
+        "tabOrder": 3
+      },
+      "title": "Yr",
+      "type": "slicer",
+      "bindings": {
+        "Values": [
+          "Calendar.yr"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Issues.issue",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 140,
+        "width": 303,
+        "height": 92,
+        "z": 4,
+        "tabOrder": 4
+      },
+      "title": "Complaint-Flagged Reviews",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Complaint-Flagged Reviews"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Issues.issue",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 331,
+        "y": 140,
+        "width": 303,
+        "height": 92,
+        "z": 5,
+        "tabOrder": 5
+      },
+      "title": "Complaint Associations",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Complaint Associations"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Issues.issue",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 646,
+        "y": 140,
+        "width": 303,
+        "height": 92,
+        "z": 6,
+        "tabOrder": 6
+      },
+      "title": "Detected Complaint Rate",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Detected Complaint Rate"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Issues.issue",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 961,
+        "y": 140,
+        "width": 303,
+        "height": 92,
+        "z": 7,
+        "tabOrder": 7
+      },
+      "title": "Reviews With Multiple Complaints",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Reviews With Multiple Complaints"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Issues.issue",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 242,
+        "width": 408,
+        "height": 184,
+        "z": 8,
+        "tabOrder": 8
+      },
+      "title": "Heuristic associations",
+      "type": "clusteredBarChart",
+      "bindings": {
+        "Category": [
+          "Issues.issue"
+        ],
+        "Y": [
+          "Complaint Associations"
+        ]
+      },
+      "sorting": [
+        "Complaint Associations",
+        "Descending"
+      ],
+      "filters": [
+        "Platforms.platform",
+        "Issues.issue",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 436,
+        "y": 242,
+        "width": 408,
+        "height": 184,
+        "z": 9,
+        "tabOrder": 9
+      },
+      "title": "Pareto · cumulative share",
+      "type": "lineClusteredColumnComboChart",
+      "bindings": {
+        "Category": [
+          "Issues.issue"
+        ],
+        "Y": [
+          "Complaint Associations"
+        ],
+        "Y2": [
+          "Cumulative Complaint Percentage"
+        ]
+      },
+      "sorting": [
+        "Complaint Associations",
+        "Descending"
+      ],
+      "filters": [
+        "Platforms.platform",
+        "Issues.issue",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 856,
+        "y": 242,
+        "width": 408,
+        "height": 184,
+        "z": 10,
+        "tabOrder": 10
+      },
+      "title": "Market detection rate",
+      "type": "clusteredBarChart",
+      "bindings": {
+        "Category": [
+          "Platforms.platform"
+        ],
+        "Y": [
+          "Detected Complaint Rate"
+        ]
+      },
+      "sorting": [
+        "Detected Complaint Rate",
+        "Descending"
+      ],
+      "filters": [
+        "Platforms.platform",
+        "Issues.issue",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 438,
+        "width": 408,
+        "height": 184,
+        "z": 11,
+        "tabOrder": 11
+      },
+      "title": "Issue concentration",
+      "type": "pivotTable",
+      "bindings": {
+        "Rows": [
+          "Categories.category"
+        ],
+        "Columns": [
+          "Issues.issue"
+        ],
+        "Values": [
+          "Complaint Associations"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Issues.issue",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 436,
+        "y": 438,
+        "width": 408,
+        "height": 184,
+        "z": 12,
+        "tabOrder": 12
+      },
+      "title": "Product opportunities · ≥10",
+      "type": "clusteredBarChart",
+      "bindings": {
+        "Category": [
+          "Products.product_label"
+        ],
+        "Y": [
+          "Eligible Complaint Rate"
+        ]
+      },
+      "sorting": [
+        "Eligible Complaint Rate",
+        "Descending"
+      ],
+      "filters": [
+        "Platforms.platform",
+        "Issues.issue",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 856,
+        "y": 438,
+        "width": 408,
+        "height": 184,
+        "z": 13,
+        "tabOrder": 13
+      },
+      "title": "Dated detection rate",
+      "type": "lineChart",
+      "bindings": {
+        "Category": [
+          "Calendar.period"
+        ],
+        "Y": [
+          "Dated Complaint Rate"
+        ]
+      },
+      "sorting": [
+        "Calendar.period",
+        "Ascending"
+      ],
+      "filters": [
+        "Platforms.platform",
+        "Issues.issue",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    },
+    {
+      "position": {
+        "x": 16,
+        "y": 634,
+        "width": 1248,
+        "height": 72,
+        "z": 14,
+        "tabOrder": 14
+      },
+      "title": "ReviewNexus AI  /  Complaint Analytics  ·  Sample  /  stored AI only, independent of slicers",
+      "type": "card",
+      "bindings": {
+        "Values": [
+          "Insight Status"
+        ]
+      },
+      "sorting": null,
+      "filters": [
+        "Platforms.platform",
+        "Issues.issue",
+        "Calendar.yr"
+      ],
+      "interaction": "native filter context unless disconnected",
+      "theme": "ReviewNexus AI"
+    }
+  ]
+}

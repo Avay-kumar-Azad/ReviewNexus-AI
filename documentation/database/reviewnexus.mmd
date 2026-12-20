@@ -1,0 +1,106 @@
+erDiagram
+    users {
+        bigint user_id PK
+        text email
+        text password_hash
+        text display_name
+        text account_status
+        text account_role
+        timestamptz created_at
+        timestamptz updated_at
+    }
+    platforms {
+        smallint platform_id PK
+        varchar platform_name
+    }
+    categories {
+        smallint category_id PK
+        varchar category_name
+    }
+    brands {
+        bigint brand_id PK
+        varchar brand_name
+    }
+    products {
+        smallint platform_id PK, FK
+        varchar source_product_id PK
+        text product_name
+        smallint category_id FK
+        bigint brand_id FK
+        varchar source_category
+        varchar store
+        numeric product_average_rating
+        bigint product_rating_count
+        text product_categories
+        boolean metadata_matched
+    }
+    customers {
+        smallint platform_id PK, FK
+        varchar source_customer_id PK
+    }
+    reviews {
+        varchar review_id PK
+        smallint platform_id FK
+        varchar source_product_id FK
+        varchar source_customer_id FK
+        varchar product_asin
+        text review_title
+        text review_text
+        smallint rating
+        date review_date
+        bigint review_timestamp
+        integer helpful_votes
+        boolean verified_purchase
+        numeric observed_price
+        varchar sentiment
+        varchar sentiment_label_source
+    }
+    sentiment_results {
+        bigint result_id PK
+        varchar review_id FK
+        text model_name
+        text model_version
+        varchar predicted_sentiment
+        numeric confidence
+        timestamptz predicted_at
+    }
+    complaint_categories {
+        smallint complaint_category_id PK
+        varchar complaint_name
+    }
+    review_complaints {
+        varchar review_id PK, FK
+        smallint complaint_category_id PK, FK
+        text detection_method
+        numeric confidence
+        timestamptz detected_at
+    }
+    ai_insights {
+        bigint insight_id PK
+        bigint user_id FK
+        text insight_type
+        text summary
+        jsonb filter_scope
+        text model_name
+        text model_version
+        timestamptz generated_at
+    }
+    analysis_history {
+        bigint activity_id PK
+        bigint user_id FK
+        text activity_type
+        text page_scope
+        jsonb activity_metadata
+        timestamptz occurred_at
+    }
+    platforms ||--o{ products : relates
+    categories ||--o{ products : relates
+    brands |o--o{ products : relates
+    platforms ||--o{ customers : relates
+    products ||--o{ reviews : relates
+    customers |o--o{ reviews : relates
+    reviews ||--o{ sentiment_results : relates
+    reviews ||--o{ review_complaints : relates
+    complaint_categories ||--o{ review_complaints : relates
+    users |o--o{ ai_insights : relates
+    users ||--o{ analysis_history : relates

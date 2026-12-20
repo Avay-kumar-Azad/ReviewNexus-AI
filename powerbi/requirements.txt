@@ -1,0 +1,7 @@
+python-docx
+python-pptx
+jsonschema
+referencing
+requests
+PyMuPDF
+pywin32; sys_platform == "win32"
