@@ -19,9 +19,5 @@ secondaryBackgroundColor = "#1E293B"
 textColor = "#F1F5F9"
 primaryColor = "#A78BFA"
 
-[server]
-port = 8501
-address = "localhost"
-
 [browser]
 gatherUsageStats = false

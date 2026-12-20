@@ -10,11 +10,17 @@ Use Python 3.13 in a new environment. From the repository root in Windows PowerS
 
 ```powershell
 py -3.13 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements-demo.txt
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -m streamlit run app.py --server.address localhost
 ```
 
 Open [localhost:8501](http://localhost:8501). Choose a marketplace and category. Compare the share of four- and five-star ratings with counts of fictional issues. Reset the filters to return to the combined view. The monthly table shows the figures behind the trend.
+
+## Hosting configuration
+
+Community Cloud should use the root `app.py`, Python 3.13 and `requirements.txt`. The root dependency file contains only the two direct dashboard dependencies. Keep `requirements-demo.txt` identical for existing demo instructions. Research and BI packages are optional development dependencies. The hosted process supplies its own server binding. Always use `--server.address localhost` when testing locally.
+
+The dashboard requires no secrets, external assets or database connection. Its in-memory SQLite database is recreated from deterministic inputs. This is a deployment candidate. No public link has been issued. See [Community Cloud readiness](documentation/community_cloud.md) for measurements, permissions and deployment steps.
 
 ## Business objectives
 
@@ -55,13 +61,13 @@ Read the [source roadmap](documentation/roadmap.md), [data policy](documentation
 For the wider offline suite, install the development dependencies in the same environment.
 
 ```powershell
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt -r powerbi/requirements.txt
+.\.venv\Scripts\python.exe -m pip install -r requirements-research.txt -r powerbi/requirements.txt
 .\.venv\Scripts\python.exe -m pytest -q -o cache_dir=reports/etl/.pytest_cache -rs
 ```
 
 Use `tests/test_publication.py` for the focused demo checks. The source-only suite exercises all twelve marketplace and category filter combinations, SQL parameter handling, Streamlit reruns and reset, and reference logic. Tests requiring a private generated Desktop project or academic exports are conditional. The Windows research dependency lock is supplied for reference. The demo has its own two direct dependencies.
 
-### Release validation
+### Original source release validation
 
 On Windows with Python 3.13.7 and the existing development environment, the independent offline suite completed in **100.55 seconds with 484 passes and 2 skips**. The skipped checks require a generated Desktop project and private academic documents. A separate loopback browser check confirmed both charts, a marketplace filter, reset and mobile-width layout. This was not a fresh dependency install or a live PostgreSQL, Desktop or Gemini test.
 

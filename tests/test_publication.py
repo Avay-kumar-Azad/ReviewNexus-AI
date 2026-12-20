@@ -38,3 +38,36 @@ def test_demo_filter_and_reset():
     assert not app.exception
     assert [m.value for m in app.metric] == initial
     assert all(s.value == "All" for s in app.selectbox)
+
+
+def test_cloud_runtime():
+    import tomllib
+
+    root = Path(__file__).resolve().parents[1]
+    demo = (root / "requirements-demo.txt").read_text().splitlines()
+    assert (root / "requirements.txt").read_text().splitlines() == demo
+    assert {item.split("==")[0] for item in demo} == {"streamlit", "pandas"}
+    config = tomllib.loads((root / ".streamlit/config.toml").read_text())
+    assert not {"address", "port"}.intersection(config.get("server", {}))
+    assert not any((root / name).exists() for name in ("uv.lock", "Pipfile", "environment.yml", "pyproject.toml"))
+
+
+def test_demo_disclosure_and_kpis():
+    app = AppTest.from_file(str(Path(__file__).resolve().parents[1] / "app.py"), default_timeout=90)
+    app.run()
+    assert not app.exception
+    assert any("fictional" in item.value for item in app.markdown)
+    for store, category in [("All", "All"), (STORES[1], CATEGORIES[2])]:
+        app.selectbox[0].select(store)
+        app.selectbox[1].select(category).run()
+        assert not app.exception
+        sample = [r for r in examples() if store in ("All", r[0]) and category in ("All", r[1])]
+        count = len(sample)
+        assert [m.value for m in app.metric] == [
+            f"{count:,}",
+            f"{sum(r[3] for r in sample) / count:.2f} / 5",
+            f"{100 * sum(r[3] >= 4 for r in sample) / count:.1f}%",
+            str(sum(r[4] is not None for r in sample)),
+        ]
+        assert len(app.dataframe) == 2
+        assert app.dataframe[1].value["Reviews"].sum() == count

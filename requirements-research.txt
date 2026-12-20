@@ -1,0 +1,55 @@
+
+# ReviewNexus AI - Optional research and development dependencies
+
+# Data Analytics
+-r requirements.txt
+numpy
+openpyxl
+
+# Web Application
+plotly
+
+# Database Connectivity
+sqlalchemy
+psycopg[binary]
+python-dotenv
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+joblib
+
+# Natural Language Processing
+nltk
+
+# Generative AI
+google-genai
+
+# Authentication
+bcrypt
+email-validator
+
+# Report Generation
+reportlab
+pillow
+
+# Jupyter Notebook
+jupyter
+ipykernel
+
+# Testing
+pytest
+argon2-cffi>=25.1.0
+defusedxml>=0.7.1
+
+# Direct dependencies for the reference utilities and offline validation
+certifi
+kagglehub
+requests
+jsonschema
+referencing
+threadpoolctl
+pydantic
